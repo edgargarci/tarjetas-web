@@ -2,6 +2,9 @@
 
 Escena de las tarjetas exportada desde Blender 5.2 y reproducida con three.js + Vite.
 
+- **Demo en vivo:** https://edgargarci.github.io/tarjetas-web/
+- **Video:** [media/demo.mp4](media/demo.mp4)
+
 ## Ejecutar
 
 ```powershell
