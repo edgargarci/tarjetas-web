@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tarjetas 3D</title>
+    <!-- Demo privado: que los buscadores no lo indexen -->
+    <meta name="robots" content="noindex, nofollow" />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <canvas id="escena"></canvas>
+    <div id="carga"><p>Cargando escena… <span id="progreso">0%</span></p></div>
+    <p id="pista" hidden aria-live="polite"></p>
+    <div id="flechas" hidden>
+      <button id="anterior" type="button" class="flecha" aria-label="Tarjeta anterior">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg>
+      </button>
+      <button id="siguiente" type="button" class="flecha" aria-label="Tarjeta siguiente">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg>
+      </button>
+    </div>
+    <div id="etiqueta" hidden></div>
+    <div id="controles">
+      <button id="volver" type="button" hidden>← Volver al centro</button>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
